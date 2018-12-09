@@ -1,5 +1,5 @@
 Zavrsen je engine. 
-Program se pokrece iz terminala. U svakom potezu u prvoj fazi igre igrac nosi polje na koje hoce da
+Program se pokrece iz terminala. U svakom potezu u prvoj fazi igre igrac unosi polje na koje hoce da
 postavi figuru (to polje mora biti prazno). Ukoliko je napravio micu ispisace mu se poruka i moci ce da odnese neku protivnikovu figuru koja nije u mici (osim ako nema ni jedne figure koja nije u mici, onda moze da se nosi koja god.)
 Igrac i AI postavljaju po 9  figura u prvoj fazi igre. 
 -------------------------------------------------------------------------------------------------------------------
